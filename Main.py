@@ -63,6 +63,7 @@ def Parse_Sudoku(string):
 
 #Initalizing the object
 if __name__ == '__main__':
+    choice = input("")
     easy = SudokuBrute(None)
     medium = SudokuBrute(None)
     hard = SudokuBrute(None)
